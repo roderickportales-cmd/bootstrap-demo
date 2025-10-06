@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"> <!-- Use UTF-8 encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Makes the page responsive on mobile devices -->
+  <title>Intro to Bootstrap 5.3</title>
+  <!-- Bootstrap 5.3 CSS (via CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+</head>
+<body>
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Bootstrap 5.3</a> <!-- Site name -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span> <!-- Hamburger icon for mobile -->
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto"> <!-- Align links to the right -->
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Docs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Examples</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- ===== HERO SECTION ===== -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text Column -->
+        <div class="col-md-6">
+          <h1 class="display-5 fw-bold mb-3">Build Faster with Bootstrap 5.3</h1>
+          <p class="lead">Bootstrap is the world’s most popular front-end framework for creating responsive, mobile-first websites — easily and efficiently.</p>
+          <a href="https://getbootstrap.com" class="btn btn-primary btn-lg mt-3" target="_blank">Visit Bootstrap Website</a>
+        </div>
+        <!-- Image Column -->
+        <div class="col-md-6 text-center">
+          <img src="https://via.placeholder.com/500x300?text=Bootstrap+5.3"
+               class="img-fluid rounded"
+               alt="Bootstrap logo example">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== BENEFITS / 3-CARD SECTION ===== -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Why Use Bootstrap?</h2>
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">1. Easy to Use</h5>
+              <p class="card-text">Just add a few lines of code, and you can start designing responsive websites — no complex setup required.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">2. Fully Responsive</h5>
+              <p class="card-text">Bootstrap layouts automatically adjust to look great on phones, tablets, and desktops.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">3. Ready-Made Components</h5>
+              <p class="card-text">Use prebuilt buttons, cards, forms, modals, and more — all designed beautifully and consistently.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== GRID FEATURE SECTION ===== -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Bootstrap Key Features</h2>
+      <div class="row g-4">
+        <!-- 8 Boxes: 2 Rows × 4 Columns -->
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Responsive Grid System</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Utility Classes</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Customizable Themes</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Modern Components</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Easy Integration</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Accessibility Ready</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Open Source</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="p-3 border rounded text-center">Strong Community</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container text-center">
+      <h5>Start Learning Bootstrap Today</h5>
+      <p class="mb-3">Whether you’re a beginner or a pro, Bootstrap helps you design responsive sites quickly and confidently.</p>
+      <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/"
+         class="btn btn-primary" target="_blank">Get Started with Docs</a>
+      <p class="mt-3 mb-0 small text-secondary">© 2025 Learn Bootstrap Demo Page</p>
+    </div>
+  </footer>
+  <!-- Bootstrap JS Bundle (includes Popper) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+  </script>
+</body>
+</html>
